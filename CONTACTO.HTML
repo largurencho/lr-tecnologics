@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto | L.R TECNOLOGICS</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- SECCION CONTACTO -->
+    <main class="contacto">
+
+        <section class="contacto-principal">
+
+            <span class="contacto-etiqueta">
+                ESTAMOS PARA AYUDARTE
+            </span>
+
+            <h1>
+                Hablemos de <span>tecnología</span>
+            </h1>
+
+            <p>
+                ¿Tienes alguna pregunta o necesitas una solución tecnológica?
+                En L.R TECNOLOGICS estamos listos para atenderte.
+            </p>
+
+        </section>
+
+<!-- FORMULARIO Y DATOS DE CONTACTO -->
+<section class="contacto-contenido">
+
+    <div class="contacto-informacion">
+
+        <span class="contacto-etiqueta">
+            CONTACTA CON NOSOTROS
+        </span>
+
+        <h2>Estamos aquí para <span>ayudarte</span></h2>
+
+        <p>
+            Cuéntanos qué necesitas. Estamos preparados
+            para ofrecerte soluciones tecnológicas,
+            mantenimiento y productos de calidad.
+        </p>
+
+        <div class="contacto-dato">
+            <div class="contacto-icono">
+                <i class="fa-solid fa-phone"></i>
+            </div>
+            <div>
+                <h3>Teléfono</h3>
+                <p>+57 324 288 9633</p>
+            </div>
+        </div>
+
+        <div class="contacto-dato">
+            <div class="contacto-icono">
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div>
+                <h3>Correo electrónico</h3>
+                <p>deivisbe@gmail.com</p>
+            </div>
+        </div>
+
+        <div class="contacto-dato">
+            <div class="contacto-icono">
+                <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <div>
+                <h3>Cobertura</h3>
+                <p>Envíos a todo Colombia</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FORMULARIO -->
+    <div class="contacto-formulario">
+
+        <h2>Envíanos un mensaje</h2>
+
+        
+<form id="formularioContacto"
+      action="https://formsubmit.co/deivisbe@gmail.com"
+      method="POST">
+
+    <input type="hidden" name="_subject"
+           value="Nuevo mensaje - L.R TECNOLOGICS">
+
+    <input type="hidden" name="_template"
+           value="table">
+
+    <input type="hidden" name="_captcha"
+           value="false">
+
+    <div class="campo-contacto">
+        <label for="nombre">Nombre completo</label>
+        <input type="text"
+               id="nombre"
+               name="nombre"
+               placeholder="Escribe tu nombre"
+               required>
+    </div>
+
+    <div class="campo-contacto">
+        <label for="correo">Correo electrónico</label>
+        <input type="email"
+               id="correo"
+               name="email"
+               placeholder="ejemplo@correo.com"
+               required>
+    </div>
+
+    <div class="campo-contacto">
+        <label for="asunto">Asunto</label>
+        <select id="asunto"
+                name="asunto"
+                required>
+            <option value="">Selecciona una opción</option>
+            <option>Compra de productos</option>
+            <option>Mantenimiento de computadores</option>
+            <option>Reparación de equipos</option>
+            <option>Instalación de software</option>
+            <option>Otra consulta</option>
+        </select>
+    </div>
+
+    <div class="campo-contacto">
+        <label for="mensaje">Tu mensaje</label>
+        <textarea id="mensaje"
+                  name="mensaje"
+                  placeholder="Cuéntanos cómo podemos ayudarte..."
+                  rows="5"
+                  required></textarea>
+    </div>
+
+    <button type="submit" class="btn-contacto">
+        Enviar mensaje
+        <i class="fa-solid fa-paper-plane"></i>
+    </button>
+
+</form>
+<div id="mensajeExito" class="mensaje-exito" style="display: none;">
+    <i class="fa-solid fa-circle-check"></i>
+    <h3>¡Mensaje enviado correctamente!</h3>
+    <p>
+        Gracias por contactar a L.R TECNOLOGICS.
+        Hemos recibido tu mensaje y pronto nos comunicaremos contigo.
+    </p>
+</div>
+
+    </div>
+
+</section>
+
+    
+    </main>
+
+    <!-- CONEXIÓN CON JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
